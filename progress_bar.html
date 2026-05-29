@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#ececec;
+    font-family:sans-serif;
+}
+
+.box{
+    width:350px;
+}
+
+.progress{
+    width:100%;
+    height:28px;
+    background:#cfcfcf;
+    border-radius:20px;
+    overflow:hidden;
+    position:relative;
+}
+
+.fill{
+    height:100%;
+    width:75%;
+    background:#2196f3;
+    animation:load 3s;
+}
+
+.text{
+    position:absolute;
+    right:12px;
+    top:5px;
+    color:white;
+    font-size:13px;
+    font-weight:bold;
+}
+
+@keyframes load{
+    from{
+        width:0;
+    }
+    to{
+        width:75%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <div class="progress">
+        <div class="fill"></div>
+        <div class="text">75%</div>
+    </div>
+</div>
+
+</body>
+</html>

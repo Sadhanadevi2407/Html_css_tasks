@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Card Grid</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:20px;
+    font-family:Arial;
+    background:#eeeeee;
+}
+
+.main{
+    display:grid;
+    grid-template-columns:auto auto auto;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 5px lightgray;
+}
+
+.card h3{
+    margin-top:0;
+}
+
+@media screen and (max-width:700px){
+
+    .main{
+        grid-template-columns:auto;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="main">
+
+    <div class="card">
+        <h3>Card 1</h3>
+        <p>This is first card.</p>
+    </div>
+
+    <div class="card">
+        <h3>Card 2</h3>
+        <p>This is second card.</p>
+    </div>
+
+    <div class="card">
+        <h3>Card 3</h3>
+        <p>This is third card.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
